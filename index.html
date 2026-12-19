@@ -1,137 +1,921 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Salixo</title>
+  <title>Salixo — Skip the Salon Wait Across Kerala</title>
+  <meta name="description" content="Salixo is a salon slot booking platform connecting customers with local barbershops and salons across Kerala. Reserve your priority slot for a flat ₹5 platform convenience fee via Razorpay.">
+  <meta name="theme-color" content="#0B132B">
+  <meta property="og:title" content="Salixo — The Waiting Chair is Now Salixo.">
+  <meta property="og:description" content="Book your salon slots in advance, skip the waiting line, and manage your grooming effortlessly across Kerala.">
+  <meta property="og:type" content="website">
+
+  <!-- Clean Startup Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            salixo: {
+              bg: '#0B132B',
+              card: '#10192D',
+              surface: '#152038',
+              border: '#1E2A47',
+              accent: '#2563EB',
+              accentHover: '#1D4ED8',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+          },
+          boxShadow: {
+            glow: '0 0 60px -15px rgba(37, 99, 235, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
   <style>
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      color: #2d3748;
-      background-color: #f7fafc;
-      padding: 24px 16px;
-      margin: 0;
+      background-color: #0B132B;
+      color: #CBD5E1;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     }
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      background: #ffffff;
-      padding: 32px;
-      border-radius: 12px;
-      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    .hero-glow {
+      background: radial-gradient(ellipse 65% 55% at 50% -5%, rgba(37, 99, 235, 0.24), transparent 72%);
     }
-    h1 {
-      font-size: 1.8rem;
-      color: #1a202c;
-      border-bottom: 2px solid #edf2f7;
-      padding-bottom: 12px;
+    .card-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .policy-prose h3 {
+      color: #FFFFFF;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-top: 1.6rem;
+      margin-bottom: 0.5rem;
+    }
+    .policy-prose h3:first-child {
       margin-top: 0;
     }
-    h2 {
-      font-size: 1.25rem;
-      color: #2b6cb0;
-      margin-top: 24px;
-      margin-bottom: 8px;
+    .policy-prose p {
+      color: #CBD5E1;
+      font-size: 0.9375rem;
+      line-height: 1.7;
+      margin-bottom: 0.75rem;
     }
-    p, li {
-      font-size: 0.95rem;
-      color: #4a5568;
+    .policy-prose ul {
+      list-style-type: disc;
+      padding-left: 1.35rem;
+      margin-bottom: 0.9rem;
     }
-    ul {
-      padding-left: 20px;
+    .policy-prose li {
+      color: #CBD5E1;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      margin-bottom: 0.45rem;
     }
-    li {
-      margin-bottom: 6px;
-    }
-    a {
-      color: #3182ce;
-      text-decoration: none;
-    }
-    a:hover {
+    .policy-prose a {
+      color: #60A5FA;
       text-decoration: underline;
+      text-underline-offset: 3px;
     }
-    .effective-date {
+    .policy-prose a:hover {
+      color: #93C5FD;
+    }
+    .policy-prose strong {
+      color: #F8FAFC;
       font-weight: 600;
-      color: #718096;
-      margin-bottom: 20px;
-    }
-    hr {
-      border: 0;
-      height: 1px;
-      background: #e2e8f0;
-      margin: 28px 0;
     }
   </style>
 </head>
-<body>
+<body class="antialiased selection:bg-salixo-accent selection:text-white">
 
-<div class="container">
-  <h1>Privacy Policy</h1>
-  <p class="effective-date">Effective Date: August 25, 2026</p>
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 border-b border-salixo-border/80 bg-salixo-bg/85 backdrop-blur-md">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-6" aria-label="Primary Navigation">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-2.5 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-salixo-accent rounded-lg">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-salixo-accent shadow-lg shadow-blue-600/25">
+          <!-- Minimal geometric slot/chair emblem -->
+          <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" stroke-opacity="0.35"/>
+            <path d="M12 7v5l3.2 2"/>
+            <path d="M6.5 19.5 8 17.5"/>
+            <path d="M17.5 19.5 16 17.5"/>
+          </svg>
+        </span>
+        <span class="text-xl font-bold tracking-tight">Salixo</span>
+      </a>
 
-  <p>This privacy policy applies to the <strong>Salixo</strong> mobile application and related web platforms (collectively, the "Application"), operated by the Salixo team ("Service Provider", "we", "us", or "our").</p>
+      <!-- Desktop Links -->
+      <div class="hidden items-center gap-8 md:flex">
+        <a href="#about" class="text-sm font-medium text-slate-300 transition hover:text-white">About</a>
+        <a href="#features" class="text-sm font-medium text-slate-300 transition hover:text-white">Features</a>
+        <a href="#policies" class="text-sm font-medium text-slate-300 transition hover:text-white">Policies</a>
+        <a href="#contact" class="text-sm font-medium text-slate-300 transition hover:text-white">Contact</a>
+      </div>
 
-  <h2>1. Information Collection and Use</h2>
-  <p>When you download, register, and use the Application, we collect information to provide, maintain, and improve our booking and appointment services. This includes:</p>
-  <ul>
-    <li><strong>Personal Information:</strong> Name, phone number, email address, and profile details provided during account creation and authentication.</li>
-    <li><strong>Usage & Device Information:</strong> Device IP address, operating system, unique device identifiers, and timestamps of app interactions.</li>
-  </ul>
+      <!-- Desktop CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <button type="button" data-open-download class="inline-flex items-center gap-2 rounded-lg bg-salixo-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-salixo-accentHover focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400">
+          Get App
+          <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M3 10a.75.75 0 0 1 .75-.75h10.638L10.23 5.29a.75.75 0 1 1 1.04-1.08l5.5 5.25a.75.75 0 0 1 0 1.08l-5.5 5.25a.75.75 0 1 1-1.04-1.08l4.158-3.96H3.75A.75.75 0 0 1 3 10Z" clip-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
 
-  <h2>2. Location Information</h2>
-  <p>The Application collects precise or approximate location information with your explicit permission to:</p>
-  <ul>
-    <li>Help you discover nearby salons, barbershops, and service providers.</li>
-    <li>Provide navigation and accurate travel time estimates.</li>
-    <li>Support localized operational features and improvements.</li>
-  </ul>
+      <!-- Mobile Menu Toggle -->
+      <button type="button" id="mobile-menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu" class="inline-flex items-center justify-center rounded-lg border border-salixo-border bg-salixo-card p-2 text-slate-300 transition hover:text-white md:hidden">
+        <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </nav>
 
-  <h2>3. Payments & Razorpay Integration</h2>
-  <p>For processing service bookings and digital payments, the Application utilizes <strong>Razorpay</strong> payment gateway.</p>
-  <ul>
-    <li>We <strong>do not</strong> store your credit/debit card numbers, CVVs, net banking credentials, or UPI PINs on our servers.</li>
-    <li>Payment data is encrypted and processed directly by Razorpay under industry-standard PCI-DSS compliance.</li>
-    <li>For more details on how payment data is handled, please review <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener noreferrer">Razorpay's Privacy Policy</a>.</li>
-  </ul>
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden border-t border-salixo-border bg-salixo-card px-5 py-4 md:hidden">
+      <div class="flex flex-col space-y-3">
+        <a href="#about" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-salixo-surface hover:text-white">About</a>
+        <a href="#features" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-salixo-surface hover:text-white">Features &amp; Pricing</a>
+        <a href="#policies" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-salixo-surface hover:text-white">Policies</a>
+        <a href="#contact" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-salixo-surface hover:text-white">Contact</a>
+        <button type="button" data-open-download class="mt-2 inline-flex w-full items-center justify-center rounded-lg bg-salixo-accent px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-salixo-accentHover">
+          Download App (Coming Soon)
+        </button>
+      </div>
+    </div>
+  </header>
 
-  <h2>4. Third-Party Services</h2>
-  <p>The Application integrates with third-party service providers for analytics, error logging, authentication, and core functionality. Each provider handles data in accordance with their respective privacy policies:</p>
-  <ul>
-    <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
-    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Authentication & Firestore</a></li>
-    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase</a></li>
-    <li><a href="https://firebase.google.com/support/privacy/" target="_blank" rel="noopener noreferrer">Firebase Crashlytics</a></li>
-    <li><a href="https://razorpay.com/privacy/" target="_blank" rel="noopener noreferrer">Razorpay Payment Gateway</a></li>
-  </ul>
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden hero-glow card-grid-bg border-b border-salixo-border/60">
+      <div class="mx-auto max-w-6xl px-5 py-20 sm:px-6 md:py-24 lg:py-28">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <!-- Left Copy -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-3.5 py-1.5 text-xs font-medium text-blue-300">
+              <span class="h-2 w-2 rounded-full bg-salixo-accent"></span>
+              Launching Across Kerala
+            </div>
 
-  <h2>5. Data Retention Policy</h2>
-  <ul>
-    <li><strong>User Provided Data:</strong> Retained for the active duration of your account plus up to 12 months thereafter for customer support and dispute resolution, unless required longer by law.</li>
-    <li><strong>Transaction & Booking Records:</strong> Maintained for accounting and statutory tax compliance as required under applicable Indian laws.</li>
-    <li><strong>Anonymized Data:</strong> Aggregated diagnostic data is kept indefinitely to optimize service performance.</li>
-  </ul>
+            <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.08]">
+              The Waiting Chair is Now <span class="text-blue-400">Salixo.</span>
+            </h1>
 
-  <h2>6. Account Deletion & User Rights</h2>
-  <p>You have full control over your personal data. You may request access to, correction of, or permanent deletion of your account and personal records at any time.</p>
-  <p>To request data or account deletion, please email us directly at: <a href="mailto:shahidthottupoyil@gmail.com">shahidthottupoyil@gmail.com</a>. Requests are verified and processed promptly within statutory timelines.</p>
+            <p class="mt-6 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              Book your salon slots in advance, skip the waiting line, and manage your grooming effortlessly across Kerala.
+            </p>
 
-  <h2>7. Children's Privacy</h2>
-  <p>The Application is not intended for use by children under 16 years of age. We do not knowingly collect personally identifiable information from children. If we discover that a minor has provided personal details, we will immediately delete the information from our servers.</p>
+            <div class="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+              <button type="button" data-open-download class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-salixo-accent px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition hover:bg-salixo-accentHover focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400">
+                <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12"/>
+                  <path d="m7 10 5 5 5-5"/>
+                  <path d="M5 21h14"/>
+                </svg>
+                <span>Download App (Coming Soon on Play Store &amp; App Store)</span>
+              </button>
 
-  <h2>8. Security Safeguards</h2>
-  <p>We implement physical, electronic, and procedural safeguards to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+              <a href="#pricing" class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-salixo-border bg-salixo-card/80 px-5 py-3.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500/60 hover:text-white">
+                How ₹5 Booking Works
+                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
+                </svg>
+              </a>
+            </div>
 
-  <h2>9. Changes to This Policy</h2>
-  <p>We may update our Privacy Policy periodically. Any modifications will be posted on this page with an updated effective date.</p>
+            <!-- Subtle Trust Indicators -->
+            <div class="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-medium text-slate-400">
+              <span class="inline-flex items-center gap-2">
+                <svg class="h-4 w-4 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10 1a4.5 4.5 0 0 0-4.5 4.5V9H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-.5V5.5A4.5 4.5 0 0 0 10 1Zm3 8V5.5a3 3 0 1 0-6 0V9h6Z" clip-rule="evenodd" />
+                </svg>
+                Secured by Razorpay
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <svg class="h-4 w-4 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                </svg>
+                Flat ₹5 Slot Fee
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <svg class="h-4 w-4 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="m9.69 18.933.003.001C9.89 19.02 10 19 10 19s.11.02.308-.066l.002-.001.006-.003.018-.008a5.741 5.741 0 0 0 .281-.14c.186-.096.446-.24.757-.433.62-.384 1.445-.966 2.274-1.765C15.302 14.988 17 12.493 17 9A7 7 0 1 0 3 9c0 3.492 1.698 5.988 3.355 7.584a13.731 13.731 0 0 0 2.273 1.765 11.842 11.842 0 0 0 .976.544l.062.029.018.008.006.003ZM10 11.25a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z" clip-rule="evenodd" />
+                </svg>
+                Manjeri, Malappuram, Kerala
+              </span>
+            </div>
+          </div>
 
-  <h2>10. Contact Us</h2>
-  <p>If you have any questions or suggestions regarding this Privacy Policy or your data, please contact us at:</p>
-  <p><strong>Email:</strong> <a href="mailto:shahidthottupoyil@gmail.com">shahidthottupoyil@gmail.com</a></p>
+          <!-- Right Visual: Booking Summary Preview Card -->
+          <div class="lg:col-span-5">
+            <div class="mx-auto max-w-md rounded-2xl border border-salixo-border bg-salixo-card p-6 shadow-glow">
+              <div class="flex items-center justify-between border-b border-salixo-border pb-4">
+                <div>
+                  <p class="text-xs font-medium uppercase tracking-wider text-blue-400">Priority Slot Preview</p>
+                  <p class="mt-0.5 text-base font-semibold text-white">Local Partner Salon</p>
+                </div>
+                <span class="rounded-full bg-emerald-500/15 px-2.5 py-1 text-xs font-medium text-emerald-300 border border-emerald-500/25">
+                  Confirmed
+                </span>
+              </div>
 
-  <hr>
-  <p style="font-size: 0.85rem; color: #a0aec0; text-align: center;">&copy; 2026 Salixo. All rights reserved.</p>
-</div>
+              <div class="mt-4 grid grid-cols-2 gap-3 text-sm">
+                <div class="rounded-xl border border-salixo-border bg-salixo-bg/60 p-3">
+                  <p class="text-xs text-slate-400">Scheduled Slot</p>
+                  <p class="mt-1 font-semibold text-white">Today, 4:30 PM</p>
+                </div>
+                <div class="rounded-xl border border-salixo-border bg-salixo-bg/60 p-3">
+                  <p class="text-xs text-slate-400">Grace Period</p>
+                  <p class="mt-1 font-semibold text-white">10 Minutes</p>
+                </div>
+              </div>
 
+              <div class="mt-4 space-y-2.5 rounded-xl border border-salixo-border bg-salixo-bg/60 p-4 text-sm">
+                <div class="flex items-center justify-between">
+                  <span class="text-slate-300">Platform Convenience Fee</span>
+                  <span class="font-semibold text-white">₹5</span>
+                </div>
+                <div class="flex items-center justify-between text-xs text-slate-400">
+                  <span>Paid online via Razorpay (non-refundable)</span>
+                  <span class="text-blue-400">UPI / Card</span>
+                </div>
+                <div class="my-2 border-t border-salixo-border"></div>
+                <div class="flex items-center justify-between">
+                  <span class="text-slate-300">Salon Service Charge</span>
+                  <span class="font-medium text-slate-200">Pay at counter</span>
+                </div>
+              </div>
+
+              <p class="mt-4 text-center text-xs text-slate-400">
+                Sample booking flow illustration • Reschedule window: 24 hrs post-slot
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="scroll-mt-20 border-b border-salixo-border/60 py-20 sm:py-24">
+      <div class="mx-auto max-w-6xl px-5 sm:px-6">
+        <div class="max-w-3xl">
+          <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">About Us</p>
+          <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            A technology intermediary built for local salons &amp; modern schedules.
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-slate-300">
+            <strong class="font-semibold text-white">Salixo</strong> is a technology intermediary and salon slot booking platform connecting customers with independent local barbershops and salons across Kerala. <strong class="font-semibold text-white">Salixo does not directly provide grooming, haircut, or salon services.</strong> All grooming services are performed independently by partner salons at their respective premises, while Salixo facilitates advance slot discovery, scheduling, and priority booking confirmation.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6 transition hover:border-blue-500/40">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold text-white">Skip the Waiting Chair</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              View live slot availability at nearby barbershops and salons in advance so you arrive right when your chair is ready.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6 transition hover:border-blue-500/40">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l8 4v6c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold text-white">Platform Role &amp; Clarity</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              We strictly operate as a digital booking facilitator. Pricing, service execution, and salon quality are managed independently by each partner salon.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6 transition hover:border-blue-500/40">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold text-white">Built for Kerala Salons</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Designed around how local grooming shops operate—helping barbers reduce walk-in crowding and helping customers save valuable time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features, Pricing & How It Works Section -->
+    <section id="features" class="scroll-mt-20 border-b border-salixo-border/60 py-20 sm:py-24">
+      <div id="pricing" class="mx-auto max-w-6xl scroll-mt-24 px-5 sm:px-6">
+        <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
+          <!-- Left: How It Works & Features -->
+          <div class="lg:col-span-7">
+            <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Pricing &amp; How It Works</p>
+            <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              Simple ₹5 reservation. Pay your salon directly.
+            </h2>
+            <p class="mt-4 text-base leading-relaxed text-slate-300">
+              No subscriptions, no hidden service markups. Customers pay a flat <strong class="font-semibold text-white">₹5 non-refundable platform convenience fee</strong> online via Razorpay to lock in a priority slot. The actual salon service charge is always paid directly at the salon counter.
+            </p>
+
+            <!-- 3 Steps -->
+            <div class="mt-10 space-y-5">
+              <div class="flex gap-4 rounded-2xl border border-salixo-border bg-salixo-card p-5">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-salixo-accent text-sm font-bold text-white">1</span>
+                <div>
+                  <h3 class="text-base font-semibold text-white">Discover Nearby Salons &amp; Pick a Slot</h3>
+                  <p class="mt-1 text-sm text-slate-300">Choose your preferred barbershop or salon in your area and pick an open time slot that fits your day.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 rounded-2xl border border-salixo-border bg-salixo-card p-5">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-salixo-accent text-sm font-bold text-white">2</span>
+                <div>
+                  <h3 class="text-base font-semibold text-white">Pay ₹5 Convenience Fee via Razorpay</h3>
+                  <p class="mt-1 text-sm text-slate-300">Complete the flat ₹5 non-refundable booking fee securely via UPI, card, or net banking to confirm your priority reservation.</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 rounded-2xl border border-salixo-border bg-salixo-card p-5">
+                <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-salixo-accent text-sm font-bold text-white">3</span>
+                <div>
+                  <h3 class="text-base font-semibold text-white">Arrive, Get Groomed &amp; Pay at the Counter</h3>
+                  <p class="mt-1 text-sm text-slate-300">Walk in during your scheduled time (with a 10-minute grace period) and pay the salon's regular service charge directly at the counter.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Pricing Card -->
+          <div class="lg:col-span-5 lg:mt-4">
+            <div class="rounded-2xl border-2 border-salixo-accent/60 bg-salixo-card p-7 shadow-glow">
+              <div class="flex items-center justify-between">
+                <span class="rounded-full bg-blue-500/15 px-3 py-1 text-xs font-semibold text-blue-300">Priority Slot Fee</span>
+                <span class="text-xs font-medium text-slate-400">Per Booking</span>
+              </div>
+
+              <div class="mt-5 flex items-baseline gap-2">
+                <span class="text-5xl font-extrabold tracking-tight text-white">₹5</span>
+                <span class="text-sm font-medium text-slate-300">flat convenience fee</span>
+              </div>
+              <p class="mt-2 text-xs font-medium text-amber-300/90">
+                Non-refundable platform booking fee processed via Razorpay
+              </p>
+
+              <div class="mt-6 space-y-3.5 border-t border-salixo-border pt-6 text-sm">
+                <div class="flex items-start gap-3">
+                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                  <span class="text-slate-200">Instant priority slot confirmation at partner salons</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                  <span class="text-slate-200"><strong class="text-white">10-minute grace period</strong> upon arrival</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                  <span class="text-slate-200"><strong class="text-white">24-hour post-slot reschedule window</strong> (subject to slot availability)</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="mt-0.5 h-5 w-5 shrink-0 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                  <span class="text-slate-200">Actual salon service charges paid directly at the salon counter</span>
+                </div>
+              </div>
+
+              <div class="mt-6 rounded-xl border border-salixo-border bg-salixo-bg/70 p-4 text-xs leading-relaxed text-slate-300">
+                <strong class="text-white">No hidden fees:</strong> Salixo never collects haircut, styling, or grooming service charges inside the app. Your ₹5 online payment covers only the digital platform convenience fee. Review our <a href="#refund" data-policy-link="refund" class="text-blue-400 underline underline-offset-2 hover:text-blue-300">Refund &amp; Cancellation Policy</a>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal & Compliance Policies Section -->
+    <section id="policies" class="scroll-mt-20 border-b border-salixo-border/60 py-20 sm:py-24">
+      <div class="mx-auto max-w-5xl px-5 sm:px-6">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Legal &amp; Compliance</p>
+            <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">Policies &amp; Terms</h2>
+            <p class="mt-2 text-sm text-slate-300">
+              Clear terms governing platform usage, user data privacy, and the ₹5 convenience fee.
+            </p>
+          </div>
+          <button type="button" id="toggle-all-policies" class="self-start rounded-lg border border-salixo-border bg-salixo-card px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-blue-500/50 hover:text-white sm:self-auto">
+            View All Policies
+          </button>
+        </div>
+
+        <!-- Tabs -->
+        <div id="policy-tablist" role="tablist" aria-label="Legal and compliance policies" class="mt-8 flex flex-wrap gap-2 rounded-xl border border-salixo-border bg-salixo-card p-1.5">
+          <button type="button" role="tab" id="tab-terms" aria-selected="true" aria-controls="panel-terms" data-policy-tab="terms" class="policy-tab flex-1 min-w-[160px] rounded-lg bg-salixo-accent px-4 py-2.5 text-sm font-semibold text-white transition">
+            Terms &amp; Conditions
+          </button>
+          <button type="button" role="tab" id="tab-privacy" aria-selected="false" aria-controls="panel-privacy" data-policy-tab="privacy" class="policy-tab flex-1 min-w-[160px] rounded-lg px-4 py-2.5 text-sm font-semibold text-slate-300 transition hover:bg-salixo-surface hover:text-white">
+            Privacy Policy
+          </button>
+          <button type="button" role="tab" id="tab-refund" aria-selected="false" aria-controls="panel-refund" data-policy-tab="refund" class="policy-tab flex-1 min-w-[160px] rounded-lg px-4 py-2.5 text-sm font-semibold text-slate-300 transition hover:bg-salixo-surface hover:text-white">
+            Refund &amp; Cancellation Policy
+          </button>
+        </div>
+
+        <!-- Panels Container -->
+        <div class="mt-6 space-y-6">
+          <!-- Terms & Conditions Panel -->
+          <article id="panel-terms" role="tabpanel" aria-labelledby="tab-terms" class="policy-panel rounded-2xl border border-salixo-border bg-salixo-card p-6 sm:p-8">
+            <div class="border-b border-salixo-border pb-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-bold text-white">Terms &amp; Conditions</h2>
+                <span class="rounded-full border border-salixo-border bg-salixo-bg px-3 py-1 text-xs font-medium text-slate-300">Effective Date: August 25, 2026</span>
+              </div>
+              <p class="mt-2 text-sm text-slate-400">By accessing or booking through the Salixo application or website, you agree to the following terms.</p>
+            </div>
+
+            <div class="policy-prose mt-6">
+              <h3>1. Platform Role (Technology Intermediary)</h3>
+              <p><strong>Salixo</strong> operates solely as a technology intermediary and digital slot booking platform that connects customers with independent third-party salons and barbershops across Kerala. Salixo does not own, operate, employ staff for, or directly provide any grooming or salon services. All service fulfillment, hygiene, pricing, and quality at the premises are the sole responsibility of the respective partner salon.</p>
+
+              <h3>2. ₹5 Platform Convenience Fee Rules</h3>
+              <ul>
+                <li>To reserve a priority time slot through Salixo, customers are required to pay a flat <strong>₹5 non-refundable platform convenience fee</strong> processed securely via Razorpay.</li>
+                <li>The ₹5 fee covers only the digital booking reservation and scheduling service provided by Salixo.</li>
+                <li>The actual salon service charge (for haircuts, beard trims, styling, or any other service) is <strong>not</strong> collected by Salixo and must be paid directly at the salon counter.</li>
+              </ul>
+
+              <h3>3. Arrival &amp; 10-Minute Grace Period</h3>
+              <p>Customers are expected to arrive at the partner salon by their confirmed slot start time. Each confirmed booking includes a <strong>10-minute grace period</strong> past the scheduled time. If you do not check in within this 10-minute grace period, the partner salon reserves the right to mark the slot as a <strong>no-show</strong> and assign the chair to waiting customers.</p>
+
+              <h3>4. 24-Hour Post-Slot Reschedule Window</h3>
+              <p>If you miss your reserved slot or need to adjust your appointment, you may request a reschedule within a <strong>24-hour post-slot reschedule window</strong> from your originally booked slot time (subject to available slots at the partner salon). Rescheduling within this window is allowed without an additional platform convenience fee. Once the 24-hour window expires, the booking lapses permanently and cannot be reinstated.</p>
+
+              <h3>5. User Account &amp; Conduct</h3>
+              <ul>
+                <li>You agree to provide accurate and current information (name, phone number, email address) during account registration and booking.</li>
+                <li>Fraudulent bookings, abusive conduct toward salon staff, or misuse of the platform may result in account suspension without refund of applicable platform fees.</li>
+              </ul>
+
+              <h3>6. Limitation of Liability</h3>
+              <p>As a technology intermediary, Salixo's total liability for any claim arising out of or relating to a booking transaction shall be strictly limited to the ₹5 platform convenience fee collected by Salixo for that booking. Salixo shall not be liable for any disputes, injuries, delays, or dissatisfaction arising from services performed independently by third-party salons.</p>
+
+              <h3>7. Governing Law &amp; Jurisdiction</h3>
+              <p>These Terms &amp; Conditions are governed by the laws of India. Any disputes arising in connection with Salixo shall be subject to the exclusive jurisdiction of the competent courts in Malappuram district, Kerala, India.</p>
+
+              <h3>8. Changes &amp; Contact</h3>
+              <p>We may update these Terms &amp; Conditions from time to time. Continued use of Salixo constitutes acceptance of the revised terms. For questions, email us at <a href="mailto:shahidthottupoyil@gmail.com">shahidthottupoyil@gmail.com</a>.</p>
+            </div>
+          </article>
+
+          <!-- Privacy Policy Panel (Existing Privacy Policy Content Kept Intact) -->
+          <article id="panel-privacy" role="tabpanel" aria-labelledby="tab-privacy" class="policy-panel hidden rounded-2xl border border-salixo-border bg-salixo-card p-6 sm:p-8">
+            <div class="border-b border-salixo-border pb-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-bold text-white">Privacy Policy</h2>
+                <span class="rounded-full border border-salixo-border bg-salixo-bg px-3 py-1 text-xs font-medium text-slate-300">Effective Date: August 25, 2026</span>
+              </div>
+              <div class="mt-4 rounded-xl border border-blue-500/30 bg-blue-500/10 px-4 py-3 text-sm text-blue-100">
+                <strong class="text-white">Data Commitment:</strong> Your personal details (name, phone number, email) are used strictly for booking and verification and are <strong class="text-white">never sold to third parties</strong>.
+              </div>
+            </div>
+
+            <!-- Verbatim existing privacy policy content from Salixo-Privacy/index.html & privacy.html -->
+            <div class="policy-prose mt-6">
+              <p>This privacy policy applies to the <strong>Salixo</strong> mobile application and related web platforms (collectively, the "Application"), operated by the Salixo team ("Service Provider", "we", "us", or "our").</p>
+
+              <h3>1. Information Collection and Use</h3>
+              <p>When you download, register, and use the Application, we collect information to provide, maintain, and improve our booking and appointment services. This includes:</p>
+              <ul>
+                <li><strong>Personal Information:</strong> Name, phone number, email address, and profile details provided during account creation and authentication.</li>
+                <li><strong>Usage &amp; Device Information:</strong> Device IP address, operating system, unique device identifiers, and timestamps of app interactions.</li>
+              </ul>
+
+              <h3>2. Location Information</h3>
+              <p>The Application collects precise or approximate location information with your explicit permission to:</p>
+              <ul>
+                <li>Help you discover nearby salons, barbershops, and service providers.</li>
+                <li>Provide navigation and accurate travel time estimates.</li>
+                <li>Support localized operational features and improvements.</li>
+              </ul>
+
+              <h3>3. Payments &amp; Razorpay Integration</h3>
+              <p>For processing service bookings and digital payments, the Application utilizes <strong>Razorpay</strong> payment gateway.</p>
+              <ul>
+                <li>We <strong>do not</strong> store your credit/debit card numbers, CVVs, net banking credentials, or UPI PINs on our servers.</li>
+                <li>Payment data is encrypted and processed directly by Razorpay under industry-standard PCI-DSS compliance.</li>
+                <li>For more details on how payment data is handled, please review <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener noreferrer">Razorpay's Privacy Policy</a>.</li>
+              </ul>
+
+              <h3>4. Third-Party Services</h3>
+              <p>The Application integrates with third-party service providers for analytics, error logging, authentication, and core functionality. Each provider handles data in accordance with their respective privacy policies:</p>
+              <ul>
+                <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
+                <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Authentication &amp; Firestore</a></li>
+                <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase</a></li>
+                <li><a href="https://firebase.google.com/support/privacy/" target="_blank" rel="noopener noreferrer">Firebase Crashlytics</a></li>
+                <li><a href="https://razorpay.com/privacy/" target="_blank" rel="noopener noreferrer">Razorpay Payment Gateway</a></li>
+              </ul>
+
+              <h3>5. Data Retention Policy</h3>
+              <ul>
+                <li><strong>User Provided Data:</strong> Retained for the active duration of your account plus up to 12 months thereafter for customer support and dispute resolution, unless required longer by law.</li>
+                <li><strong>Transaction &amp; Booking Records:</strong> Maintained for accounting and statutory tax compliance as required under applicable Indian laws.</li>
+                <li><strong>Anonymized Data:</strong> Aggregated diagnostic data is kept indefinitely to optimize service performance.</li>
+              </ul>
+
+              <h3>6. Account Deletion &amp; User Rights</h3>
+              <p>You have full control over your personal data. You may request access to, correction of, or permanent deletion of your account and personal records at any time.</p>
+              <p>To request data or account deletion, please email us directly at: <a href="mailto:shahidthottupoyil@gmail.com">shahidthottupoyil@gmail.com</a>. Requests are verified and processed promptly within statutory timelines.</p>
+
+              <h3>7. Children's Privacy</h3>
+              <p>The Application is not intended for use by children under 16 years of age. We do not knowingly collect personally identifiable information from children. If we discover that a minor has provided personal details, we will immediately delete the information from our servers.</p>
+
+              <h3>8. Security Safeguards</h3>
+              <p>We implement physical, electronic, and procedural safeguards to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+
+              <h3>9. Changes to This Policy</h3>
+              <p>We may update our Privacy Policy periodically. Any modifications will be posted on this page with an updated effective date.</p>
+
+              <h3>10. Contact Us</h3>
+              <p>If you have any questions or suggestions regarding this Privacy Policy or your data, please contact us at:</p>
+              <p><strong>Email:</strong> <a href="mailto:shahidthottupoyil@gmail.com">shahidthottupoyil@gmail.com</a></p>
+            </div>
+          </article>
+
+          <!-- Refund & Cancellation Policy Panel -->
+          <article id="panel-refund" role="tabpanel" aria-labelledby="tab-refund" class="policy-panel hidden rounded-2xl border border-salixo-border bg-salixo-card p-6 sm:p-8">
+            <div class="border-b border-salixo-border pb-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 class="text-2xl font-bold text-white">Refund &amp; Cancellation Policy</h2>
+                <span class="rounded-full border border-salixo-border bg-salixo-bg px-3 py-1 text-xs font-medium text-slate-300">Effective Date: August 25, 2026</span>
+              </div>
+              <div class="mt-4 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-amber-100">
+                <strong class="text-white">Important Notice:</strong> The flat <strong class="text-white">₹5 platform convenience fee is non-refundable</strong> upon user cancellation, no-show, or expiry of the 24-hour reschedule window.
+              </div>
+            </div>
+
+            <div class="policy-prose mt-6">
+              <h3>1. Non-Refundable ₹5 Platform Convenience Fee</h3>
+              <p>Salixo charges a flat <strong>₹5 platform convenience fee</strong> (paid online via Razorpay) strictly to cover real-time slot reservation, scheduling infrastructure, and booking confirmation. Once a booking slot is confirmed, this ₹5 convenience fee is <strong>non-refundable</strong>.</p>
+
+              <h3>2. Cases Where No Refund Is Issued</h3>
+              <ul>
+                <li><strong>User Cancellation:</strong> If you choose to cancel your confirmed salon slot booking for any reason.</li>
+                <li><strong>No-Show / Late Arrival:</strong> If you do not arrive at the partner salon within your scheduled slot and the <strong>10-minute grace period</strong>.</li>
+                <li><strong>Expiry of the 24-Hour Reschedule Window:</strong> If you miss your slot and fail to reschedule within the <strong>24-hour post-slot reschedule window</strong>, the booking expires permanently and the ₹5 platform convenience fee will not be refunded.</li>
+              </ul>
+
+              <h3>3. Rescheduling Alternative</h3>
+              <p>Instead of losing your booking on a missed visit, eligible users may reschedule their appointment within <strong>24 hours after the original slot time</strong> (subject to salon availability) without paying an additional ₹5 fee.</p>
+
+              <h3>4. Failed or Duplicate Payment Transactions</h3>
+              <p>If ₹5 is debited from your bank account, card, or UPI wallet due to a network error or payment gateway timeout <strong>without a confirmed booking being generated</strong>, the debited amount is automatically reversed by Razorpay and your bank within <strong>5–7 business days</strong>. If the reversal is not reflected after 7 business days, please email us with your Razorpay Payment ID and registered phone number so we can investigate and assist promptly.</p>
+
+              <h3>5. Actual Salon Service Payments</h3>
+              <p>Actual grooming and salon service charges are paid directly at the salon counter. Salixo does not collect, hold, or process salon service charges. Any billing concerns, adjustments, or refunds relating to salon services must be addressed directly with the respective partner salon.</p>
+
+              <h3>6. Contact for Payment Queries</h3>
+              <p>For assistance with failed transactions or booking discrepancies, reach out to us at <a href="mailto:shahidthottupoyil@gmail.com">shahidthottupoyil@gmail.com</a> with your booking ID or Razorpay Payment ID.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="scroll-mt-20 py-20 sm:py-24">
+      <div class="mx-auto max-w-5xl px-5 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <p class="text-xs font-semibold uppercase tracking-widest text-blue-400">Contact Us</p>
+          <h2 class="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">Get in touch with Salixo</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300">
+            Have a question about a slot booking, partner salon onboarding, or a Razorpay payment? Our team in Kerala is here to help.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Business Name -->
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 21h18"/>
+                <path d="M5 21V7l8-4v18"/>
+                <path d="M19 21V11l-6-4"/>
+              </svg>
+            </div>
+            <p class="mt-4 text-xs font-medium uppercase tracking-wider text-slate-400">Business Name</p>
+            <p class="mt-1.5 text-base font-semibold text-white">Salixo</p>
+          </div>
+
+          <!-- Location -->
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <p class="mt-4 text-xs font-medium uppercase tracking-wider text-slate-400">Location</p>
+            <p class="mt-1.5 text-sm font-semibold text-white leading-snug">Manjeri, Malappuram, Kerala, India</p>
+          </div>
+
+          <!-- Support Email -->
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <p class="mt-4 text-xs font-medium uppercase tracking-wider text-slate-400">Support Email</p>
+            <!-- Replace with your official support email if different -->
+            <a href="mailto:shahidthottupoyil@gmail.com" class="mt-1.5 block break-all text-sm font-semibold text-blue-400 transition hover:text-blue-300">
+              shahidthottupoyil@gmail.com
+            </a>
+          </div>
+
+          <!-- Phone / WhatsApp -->
+          <div class="rounded-2xl border border-salixo-border bg-salixo-card p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-500/15 text-blue-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <p class="mt-4 text-xs font-medium uppercase tracking-wider text-slate-400">Phone / WhatsApp</p>
+            <!-- Replace placeholder with your business Phone / WhatsApp number before Razorpay KYC submission -->
+            <p class="mt-1.5 text-sm font-semibold text-amber-300">+91 6282564645</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-salixo-border bg-salixo-card/60">
+    <div class="mx-auto max-w-6xl px-5 py-12 sm:px-6">
+      <div class="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+        <div>
+          <a href="#top" class="inline-flex items-center gap-2.5 text-white">
+            <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-salixo-accent">
+              <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5" stroke-opacity="0.35"/>
+                <path d="M12 7v5l3.2 2"/>
+              </svg>
+            </span>
+            <span class="text-lg font-bold tracking-tight">Salixo</span>
+          </a>
+          <p class="mt-2 max-w-sm text-xs leading-relaxed text-slate-400">
+            Technology intermediary for advance salon slot booking across Kerala. Payments securely processed via Razorpay.
+          </p>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="flex flex-wrap gap-x-6 gap-y-2.5 text-sm text-slate-300">
+          <a href="#about" class="transition hover:text-white">About</a>
+          <a href="#features" class="transition hover:text-white">Features &amp; Pricing</a>
+          <a href="#terms" data-policy-link="terms" class="transition hover:text-white">Terms &amp; Conditions</a>
+          <a href="#privacy" data-policy-link="privacy" class="transition hover:text-white">Privacy Policy</a>
+          <a href="#refund" data-policy-link="refund" class="transition hover:text-white">Refund &amp; Cancellation</a>
+          <a href="#contact" class="transition hover:text-white">Contact</a>
+        </nav>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center justify-between gap-3 border-t border-salixo-border pt-6 text-xs text-slate-400 sm:flex-row">
+        <p>&copy; 2026 Salixo. All rights reserved.</p>
+        <p>Manjeri, Malappuram, Kerala, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download App Coming Soon Modal -->
+  <div id="download-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="download-modal-title">
+    <div class="w-full max-w-md rounded-2xl border border-salixo-border bg-salixo-card p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/15 text-blue-400">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"/>
+            <path d="M12 18h.01"/>
+          </svg>
+        </div>
+        <button type="button" id="close-download-modal" aria-label="Close modal" class="rounded-lg p-1.5 text-slate-400 transition hover:bg-salixo-surface hover:text-white">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+
+      <h3 id="download-modal-title" class="mt-4 text-xl font-bold text-white">Salixo App — Coming Soon</h3>
+      <p class="mt-2 text-sm leading-relaxed text-slate-300">
+        We are preparing to launch Salixo on the <strong class="text-white">Google Play Store</strong> and <strong class="text-white">Apple App Store</strong> for customers and partner salons across Kerala.
+      </p>
+
+      <div class="mt-5 grid grid-cols-2 gap-3 text-xs font-medium text-slate-300">
+        <div class="flex items-center justify-center gap-2 rounded-xl border border-salixo-border bg-salixo-bg/70 px-3 py-3">
+          <svg class="h-4 w-4 text-blue-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.61 1.814L13.793 12 3.61 22.186a1.48 1.48 0 0 1-.61-1.2V3.014c0-.49.24-.92.61-1.2zm11.24 11.242l2.63 2.63-11.09 6.32 8.46-8.95zm3.7-3.696l2.22 1.26c.77.44.77 1.56 0 2l-2.22 1.26-2.9-2.9 2.9-2.62zM6.39 1.994l11.09 6.32-2.63 2.63-8.46-8.95z"/>
+          </svg>
+          Play Store
+        </div>
+        <div class="flex items-center justify-center gap-2 rounded-xl border border-salixo-border bg-salixo-bg/70 px-3 py-3">
+          <svg class="h-4 w-4 text-blue-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+          </svg>
+          App Store
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <a href="#contact" id="modal-contact-link" class="rounded-lg border border-salixo-border px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-salixo-surface hover:text-white">
+          Contact Team
+        </a>
+        <button type="button" id="modal-ok-btn" class="rounded-lg bg-salixo-accent px-4 py-2 text-sm font-semibold text-white transition hover:bg-salixo-accentHover">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Vanilla JS for Menu, Policy Tabs, Deep Links & Modal -->
+  <script>
+    (function () {
+      // Mobile menu toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      function setMenuOpen(open) {
+        mobileMenu.classList.toggle('hidden', !open);
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+        menuBtn.setAttribute('aria-expanded', String(open));
+      }
+
+      if (menuBtn) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+          setMenuOpen(!isOpen);
+        });
+      }
+
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMenuOpen(false);
+        });
+      });
+
+      // Policy tabs & "View All Policies" toggle
+      const policyKeys = ['terms', 'privacy', 'refund'];
+      const tabList = document.getElementById('policy-tablist');
+      const toggleAllBtn = document.getElementById('toggle-all-policies');
+      let showAllMode = false;
+
+      function activatePolicyTab(key, updateHash) {
+        if (!policyKeys.includes(key)) return;
+        showAllMode = false;
+        if (toggleAllBtn) toggleAllBtn.textContent = 'View All Policies';
+        if (tabList) tabList.classList.remove('hidden');
+
+        policyKeys.forEach(function (k) {
+          const tab = document.getElementById('tab-' + k);
+          const panel = document.getElementById('panel-' + k);
+          const active = k === key;
+
+          if (tab) {
+            tab.setAttribute('aria-selected', String(active));
+            tab.classList.toggle('bg-salixo-accent', active);
+            tab.classList.toggle('text-white', active);
+            tab.classList.toggle('text-slate-300', !active);
+            tab.classList.toggle('hover:bg-salixo-surface', !active);
+            tab.classList.toggle('hover:text-white', !active);
+          }
+          if (panel) {
+            panel.classList.toggle('hidden', !active);
+          }
+        });
+
+        if (updateHash && history.replaceState) {
+          history.replaceState(null, '', '#' + key);
+        }
+      }
+
+      function scrollToPolicies() {
+        const el = document.getElementById('policies');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      document.querySelectorAll('[data-policy-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activatePolicyTab(btn.getAttribute('data-policy-tab'), true);
+        });
+      });
+
+      document.querySelectorAll('[data-policy-link]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const key = link.getAttribute('data-policy-link');
+          activatePolicyTab(key, true);
+          scrollToPolicies();
+        });
+      });
+
+      if (toggleAllBtn) {
+        toggleAllBtn.addEventListener('click', function () {
+          showAllMode = !showAllMode;
+          if (showAllMode) {
+            policyKeys.forEach(function (k) {
+              const panel = document.getElementById('panel-' + k);
+              if (panel) panel.classList.remove('hidden');
+            });
+            toggleAllBtn.textContent = 'Switch to Tabs';
+          } else {
+            const currentHash = window.location.hash.replace('#', '');
+            activatePolicyTab(policyKeys.includes(currentHash) ? currentHash : 'terms', false);
+          }
+        });
+      }
+
+      // Handle initial URL hash (#terms, #privacy, #refund)
+      function syncHash() {
+        const hash = window.location.hash.replace('#', '').toLowerCase();
+        if (policyKeys.includes(hash)) {
+          activatePolicyTab(hash, false);
+          scrollToPolicies();
+        }
+      }
+      window.addEventListener('hashchange', syncHash);
+      if (policyKeys.includes(window.location.hash.replace('#', '').toLowerCase())) {
+        activatePolicyTab(window.location.hash.replace('#', '').toLowerCase(), false);
+        setTimeout(scrollToPolicies, 50);
+      }
+
+      // Download App Modal
+      const modal = document.getElementById('download-modal');
+      const closeBtn = document.getElementById('close-download-modal');
+      const okBtn = document.getElementById('modal-ok-btn');
+      const modalContactLink = document.getElementById('modal-contact-link');
+
+      function openModal() {
+        setMenuOpen(false);
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.classList.add('overflow-hidden');
+        okBtn.focus();
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      document.querySelectorAll('[data-open-download]').forEach(function (btn) {
+        btn.addEventListener('click', openModal);
+      });
+
+      [closeBtn, okBtn, modalContactLink].forEach(function (el) {
+        if (el) el.addEventListener('click', closeModal);
+      });
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
